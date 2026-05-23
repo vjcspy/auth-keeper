@@ -1,0 +1,11 @@
+{
+  "name": "auth-keeper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open a pinchtab browser session and keep it alive for manual SSO login.",
+  "scripts": {
+    "open": "node src/cli.js open",
+    "resume": "node src/cli.js resume"
+  }
+}
